@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HemaConnect - Red de Donación de Sangre en Tiempo Real</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Estilos de la aplicación -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>H</text></svg>">
+</head>
+<body>
+    <!-- Efecto de Fondo Tecnológico y Premium -->
+    <div class="tech-grid"></div>
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <!-- Contenedor Principal de la App -->
+    <div id="app">
+        <!-- El contenido será inyectado aquí dinámicamente por js/app.js -->
+        <div class="initial-loader">
+            <div class="spinner"></div>
+            <p>Cargando HemaConnect...</p>
+        </div>
+    </div>
+
+    <!-- Sistema de Notificaciones Toast -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Scripts de la aplicación -->
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
